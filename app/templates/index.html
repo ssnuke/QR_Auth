@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>QR Auth & Tracking — Demo</title>
+  </head>
+  <body>
+    <h1>QR Auth & Tracking — Demo</h1>
+    <form action="/items/" method="post" enctype="multipart/form-data">
+      <label>Name:</label><br />
+      <input type="text" name="name" required /><br />
+      <label>Description:</label><br />
+      <input type="text" name="description" /><br />
+      <label>Serial Number:</label><br />
+      <input type="text" name="serial_number" /><br />
+      <button type="submit">Create Item & Generate QR</button>
+    </form>
+    <p>After creating an item, the QR will be available under <code>/static/qr/</code> and you can use the verify endpoint at <code>/verify/{auth_code}</code></p>
+  </body>
+</html>
